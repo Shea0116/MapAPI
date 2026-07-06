@@ -1,0 +1,12 @@
+{
+  "name": "城市寻迹",
+  "appid": "__UNI__BAIDUMAP_DEMO",
+  "description": "uni-app + Vue 3 + Vite + 百度地图学习示例",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "h5": {
+    "title": "城市寻迹"
+  }
+}
+
